@@ -1,0 +1,6 @@
+
+ "scripts":{
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build":"rsc",
+    "start": "node dist/server.js"
+ }
